@@ -1,7 +1,7 @@
 ## Entendendo o Domínio do Problema
-Para entender o problema a ser resolvido foi utilizado o __Design Centrado ao Ser Humano (HCD)__.
+Para entender o problema a ser resolvido foi utilizado o __Design Centrado ao Ser Humano (HCD)__. A ideia geral do HCD será descrita com um pouco mais de detalhes no tópico abaixo. Todas as informações que seguem foram encontradas no documento __Human Centered Design - Kit de Ferramentas__.
 
-## Human-Centered Design ou Design Centrado ao Ser Humano (HCD)
+## Design Centrado ao Ser Humano (HCD)
 O HCD é um processo composto por diversos conjuntos de ferramentas. Foi criado dessa forma para que você possa escolher
 quais as técnicas que funcionam melhor para o seu contexto e situação. Ele pode ser utilizado separadamente ou em conjunto com outros métodos para gerar e implementar novas idéias.
 
@@ -17,3 +17,5 @@ O processo de Estratégia Centrado no Ser Humano (Human-Centered Design) começa
 soluções e protótipos.
 
 ![Img2 HCD](https://neigrando.files.wordpress.com/2012/08/processo_hcd-ouvir_criar_implementar2.png "Img2 HCD")
+
+Esses três processos também são conhecidos por __Inspiração, Ideiação e Implementação__. E esses serão os próximos passos a serem discutidos na página __Desenvolvimento__.
