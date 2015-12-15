@@ -1,5 +1,5 @@
 ## Entendendo o Domínio do Problema
-Para realizar o entendimento do problema a ser resolvido foi utilizado o __Design Centrado ao Ser Humano (HCD)__.
+Para entender o problema a ser resolvido foi utilizado o __Design Centrado ao Ser Humano (HCD)__.
 
 ## Human-Centered Design ou Design Centrado ao Ser Humano (HCD)
 O HCD é um processo composto por diversos conjuntos de ferramentas. Foi criado dessa forma para que você possa escolher
