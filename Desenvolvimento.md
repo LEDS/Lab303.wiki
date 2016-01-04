@@ -4,7 +4,7 @@ Após conversar com alguns alunos da Engenharia de Controle e Automação, foram
 
 A planta do laborátorio é demonstrada na imagem abaixo.
 
-![Planta Lab 303](https://github.com/LEDS/Lab303/blob/PlantaSupervisorio.jpg "Planta do Lab 303")
+![Planta Lab 303](https://github.com/LEDS/Lab303/blob/master/Solu%C3%A7%C3%A3o%20em%20Desenvolvimento/Imagens/PlantaSupervisorio.jpg "Planta do Lab 303")
 
 ## Ideiação
 
@@ -39,7 +39,7 @@ A [PmTech] (http://www.pmtech.com.br/canvas_PM.html) complementa dizendo que o P
 
 Em nosso projetos utilizamos o PMC para gerenciar nosso projeto, a versão final do nosso Project Model Canvas é demonstrado na figura abaixo.
 
-![PMC](https://github.com/LEDS/Lab303/blob/ProjectModelCanvas.jpg "PMC")
+![PMC](https://github.com/LEDS/Lab303/blob/master/Solu%C3%A7%C3%A3o%20em%20Desenvolvimento/Imagens/ProjectModelCanvas.jpg "PMC")
 
 ###Scrum
 No desenvolvimento do nosso projeto utilizamos a metodologia Scrum. Segundo o [desenvolvimentoagil.com] (http://www.desenvolvimentoagil.com.br/scrum/), Scrum é uma metodologia ágil para gestão e planejamento de projetos de software.
